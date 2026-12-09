@@ -3,10 +3,10 @@
   "hooks": {
     "preToolUse": [
       {
-        "match": { "tool": "bash" },
-        "run": {
-          "bash": ".github/hooks/scripts/guard-commit.sh"
-        }
+        "type": "command",
+        "matcher": "bash",
+        "bash": ".github/hooks/scripts/guard-commit.sh",
+        "timeoutSec": 30
       }
     ]
   }

@@ -1,0 +1,5 @@
+# Paths where a mistake costs the most. A person reviews these, whichever agent
+# or developer changed them. No test in this repo loads the Firestore rules, and
+# lib/domain is the layer the rest of the app depends on.
+/firebase/      @jssuthahar
+/lib/domain/    @jssuthahar
